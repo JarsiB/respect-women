@@ -1,25 +1,51 @@
-import logo from './logo.svg';
-import './App.css';
+// src/App.js
+import React from "react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "bootstrap/dist/js/bootstrap.bundle.min.js";
 
-function App() {
+import Home from "./pages/Home";
+import Initiative from "./pages/Initiative";
+// import Stories from "./pages/Stories";
+// import Achievers from "./pages/Achievers";
+// import News from "./pages/News";
+// import Supporters from "./pages/Supporters";
+// import Gallery from "./pages/Gallery";
+// import Events from "./pages/Events";
+import Contact from "./pages/Contact";
+// import NotFound from "./pages/NotFound";
+import ScrollToTop from "./components/ScrollToTop";
+
+// Optional: a simple Toast notification system using Bootstrap
+// import ToastContainer from "./components/ToastContainer";
+
+const queryClient = new QueryClient();
+
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <QueryClientProvider client={queryClient}>
+      <BrowserRouter>
+        <ScrollToTop />
+
+        {/* Global Toast Notifications (Bootstrap-based) */}
+        {/* <ToastContainer /> */}
+
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/initiative" element={<Initiative />} />
+          {/* <Route path="/stories" element={<Stories />} />
+          <Route path="/achievers" element={<Achievers />} />
+          <Route path="/news" element={<News />} />
+          <Route path="/supporters" element={<Supporters />} />
+          <Route path="/gallery" element={<Gallery />} /> */}
+          {/* <Route path="/events" element={<Events />} /> */}
+          <Route path="/contact" element={<Contact />} />
+          {/* <Route path="*" element={<NotFound />} /> */}
+        </Routes>
+      </BrowserRouter>
+    </QueryClientProvider>
   );
-}
+};
 
 export default App;

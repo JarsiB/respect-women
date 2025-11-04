@@ -1,38 +1,287 @@
-.App {
-  text-align: center;
+/* Slide Content */
+.slide-title {
+  font-size: 2.5rem; /* Desktop default */
+  font-weight: 700;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.slide-desc {
+  font-size: 1.25rem; /* Desktop default */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+/* Responsive for laptops/tablets */
+@media (max-width: 1200px) {
+  .slide-title {
+    font-size: 2rem;
+  }
+  .slide-desc {
+    font-size: 1.1rem;
   }
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Responsive for tablets/small screens */
+@media (max-width: 992px) {
+  .slide-title {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+  .slide-desc {
+    font-size: 1rem;
+    text-align: center;
+  }
+  .carousel-item .position-absolute.top-50.start-0.translate-middle-y {
+    position: static; /* move content to flow naturally */
+    transform: none;
+    text-align: center;
+    margin: 2rem auto;
+    max-width: 90%;
+  }
 }
 
-.App-link {
-  color: #61dafb;
+/* Responsive for mobile */
+@media (max-width: 576px) {
+  .slide-title {
+    font-size: 1.5rem;
+  }
+  .slide-desc {
+    font-size: 0.9rem;
+  }
 }
 
-@keyframes App-logo-spin {
+
+/*  */
+.card-custom {
+          height: 100%;
+          min-height: 320px;
+          transition: all 0.4s ease;
+        }
+        .image-col {
+          flex: 0 0 55%;
+        }
+        .content-col {
+          flex: 0 0 45%;
+        }
+        .card-hover:hover {
+          transform: translateY(-6px);
+          box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
+        }
+        .btn-gradient {
+          background: linear-gradient(90deg, #7B28B5, #b14bf4);
+          border: none;
+          transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+          background: linear-gradient(90deg, #b14bf4, #7B28B5);
+          box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.15);
+          transform: translateY(-2px);
+        }
+        @media (max-width: 767px) {
+          .image-col,
+          .content-col {
+            flex: 0 0 100%;
+          }
+        }
+
+      /*  */
+      .nav-pill {
+  position: relative;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #333;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.nav-pill::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #8e2de2, #4a00e0);
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+.nav-pill:hover {
+  color: #6a11cb;
+  box-shadow: 0 0 12px rgba(106, 17, 200, 0.15);
+  transform: translateY(-2px);
+}
+
+.nav-pill:hover::after {
+  width: 60%;
+}
+
+.nav-pill.active {
+  color: #6a11cb;
+  background: rgba(240, 235, 255, 0.8);
+  box-shadow: 0 0 10px rgba(106, 17, 200, 0.2);
+}
+
+.nav-pill.active::after {
+  width: 60%;
+}
+
+/* ✨ Aurora Glow Link Effect ✨ */
+.nav-aurora {
+  position: relative;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: #333;
+  padding: 8px 16px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.nav-aurora::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, #a770ef, #cf8bf3, #fdb99b);
+  opacity: 0.2;
+  transition: all 0.6s ease;
+}
+
+.nav-aurora:hover::before {
+  left: 0;
+}
+
+.nav-aurora:hover {
+  color: #6a11cb;
+  transform: translateY(-3px);
+}
+
+.nav-aurora.active {
+  color: #6a11cb;
+}
+
+@keyframes fadeIn {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(-5px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
   }
+}
+
+/* Glow hover for initiative logo */
+.initiative-logo:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(106, 17, 200, 0.4);
+}
+/*  */
+.nav-link-item {
+  position: relative;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link-item::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.nav-link-item:hover {
+  color: #6a11cb;
+  transform: translateY(-2px);
+}
+
+.nav-link-item:hover::after {
+  width: 100%;
+}
+
+.nav-link-item.active {
+  color: #6a11cb;
+}
+
+.nav-link-item.active::after {
+  width: 100%;
+}
+/* Floating Animation Effect */
+@keyframes floatY {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* Apply smooth floating motion to each nav link */
+.float-animation .nav-link-item {
+  animation: floatY 3.5s ease-in-out infinite;
+}
+
+/* Staggered animation for natural feel */
+.float-animation .nav-link-item:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.float-animation .nav-link-item:nth-child(3) {
+  animation-delay: 1s;
+}
+
+/* Hover Effects + Underline Animation */
+.nav-link-item {
+  position: relative;
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-link-item::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+.nav-link-item:hover {
+  color: #6a11cb;
+  transform: translateY(-2px);
+}
+
+.nav-link-item:hover::after {
+  width: 100%;
+}
+
+.nav-link-item.active {
+  color: #6a11cb;
+}
+
+.nav-link-item.active::after {
+  width: 100%;
 }
