@@ -45,7 +45,69 @@ const Initiative = () => {
     <div className="min-vh-100 d-flex flex-column">
       <Navigation />
 
-      <main className="pt-7 pb-5 flex-grow-1" style={{ paddingTop: "220px" }}>
+      <section
+        className="position-relative d-flex align-items-center justify-content-center text-center text-white"
+        style={{
+          backgroundImage:
+            "url('https://i.pinimg.com/originals/2c/b5/de/2cb5debc01126e5d608808482f65374b.jpg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          minHeight: "70vh",
+          // marginTop: "90px",
+        }}
+      >
+        {/* Overlay */}
+        <div
+          className="position-absolute top-0 start-0 w-100 h-100"
+          style={{
+            background:
+              "linear-gradient(to bottom right, rgba(123,40,181,0.7), rgba(40,0,90,0.7))",
+          }}
+        ></div>
+
+        {/* Content */}
+        <div className="position-relative container" data-aos="zoom-in">
+          <span
+            className="fw-semibold d-block mb-3"
+            style={{
+              fontSize: "1rem",
+              color: "#fff",
+              letterSpacing: "2px",
+            }}
+          >
+            # CELEBRATING HER
+          </span>
+
+          <h1
+            className="display-4 fw-bold mb-3"
+            style={{ color: "#fff", textShadow: "0 4px 10px rgba(0,0,0,0.4)" }}
+          >
+            Respect. Empower. Inspire.
+          </h1>
+
+          <p
+            className="lead mx-auto"
+            style={{ maxWidth: "720px", color: "#f3e5f5" }}
+          >
+            Together, we are building a movement that uplifts women, champions
+            equality, and redefines empowerment for a brighter tomorrow.
+          </p>
+
+          <div className="mt-4" data-aos="fade-up">
+            <button
+              className="btn px-4 py-2 fw-semibold text-white"
+              style={{
+                background: "linear-gradient(90deg, #7B28B5, #D16BA5)",
+                borderRadius: "30px",
+                border: "none",
+              }}
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+      </section>
+      <main className="pt-7 pb-5 flex-grow-1" style={{ paddingTop: "50px" }}>
         <div className="container">
           {/* Header */}
           <div className="text-center mb-5">

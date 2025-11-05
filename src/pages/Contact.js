@@ -25,19 +25,19 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email Us",
-      details: "contact@respectwomen.org",
-      link: "mailto:contact@respectwomen.org",
+      details: "Your Email",
+      // link: "mailto:contact@respectwomen.org",
     },
     {
       icon: Phone,
       title: "Call Us",
-      details: "+1 (555) 123-4567",
-      link: "tel:+15551234567",
+      details: "Your Mobile Number",
+      // link: "tel:+15551234567",
     },
     {
       icon: MapPin,
       title: "Visit Us",
-      details: "123 Empowerment Street, City, State 12345",
+      details: "Your Address",
       link: "#",
     },
     ];
@@ -55,12 +55,75 @@ const Contact = () => {
     <div className="min-vh-100 d-flex flex-column">
       <Navigation />
 
-      <main className="pt-5 pb-5 flex-grow-1 mt-5">
-        <div className="container mt-5">
+      {/* 🌸 Hero Section */}
+      <section
+        className="position-relative d-flex align-items-center justify-content-center text-center text-white"
+        style={{
+          backgroundImage:
+            "url('https://i.pinimg.com/originals/b3/45/f7/b345f7d9d2e732cc63da9a2e3db93da2.jpg')", // replace with your contact image
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          minHeight: "70vh",
+          // marginTop: "90px",
+        }}
+      >
+        {/* Overlay */}
+        <div
+          className="position-absolute top-0 start-0 w-100 h-100"
+          style={{
+            background: "url('http://wallpapercave.com/wp/gobrQdR.jpg')",
+          }}
+        ></div>
+
+        {/* Content */}
+        <div className="position-relative container" data-aos="zoom-in">
+          <span
+            className="fw-semibold d-block mb-3"
+            style={{
+              fontSize: "1rem",
+              color: "#fff",
+              letterSpacing: "2px",
+            }}
+          >
+            # CONNECT WITH US
+          </span>
+
+          <h1
+            className="display-4 fw-bold mb-3"
+            style={{ color: "#fff", textShadow: "0 4px 10px rgba(0,0,0,0.4)" }}
+          >
+            Get In Touch With Our Team
+          </h1>
+
+          <p
+            className="lead mx-auto"
+            style={{ maxWidth: "720px", color: "#f3e5f5" }}
+          >
+            We’re here to listen, support, and collaborate. Whether you have
+            questions, feedback, or ideas — let’s start the conversation today.
+          </p>
+
+          <div className="mt-4" data-aos="fade-up">
+            <button
+              className="btn px-4 py-2 fw-semibold text-white"
+              style={{
+                background: "linear-gradient(90deg, #7B28B5, #D16BA5)",
+                borderRadius: "30px",
+                border: "none",
+              }}
+            >
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <main className="pt-5 pb-5 flex-grow-1 ">
+        <div className="container ">
           {/* Header */}
           <div className="text-center mb-5 ">
             <h1
-              className="display-5 fw-bold mb-3 mt-5 p-5"
+              className="display-5 fw-bold mb-3  p-"
               style={{
                 background: "linear-gradient(to right, #7B28B5, #B14BF4)",
                 WebkitBackgroundClip: "text",

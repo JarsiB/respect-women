@@ -16,21 +16,27 @@ import Footer from "../components/Footer";
 const slides = [
   {
     image:
-      "https://wallpapers.com/images/hd/women-background-7707hoeyngzby23r.jpg",
+      "https://png.pngtree.com/background/20230611/original/pngtree-colorful-art-painting-of-a-women-picture-image_3164784.jpg",
+    // image:
+    //   "https://wallpapers.com/images/hd/women-background-7707hoeyngzby23r.jpg",
     title: "Respect Women. Empower the Future.",
     description:
       "Empowering women through awareness, education, and action. Together we create a world of respect and equality.",
   },
   {
+    // image:
+    //   "https://media.istockphoto.com/id/1459585618/vector/womens-history-month-card-poster-template-background-vector-eps-10.jpg?s=170667a&w=0&k=20&c=EsqJh5xATV5WhRZrViPM1A81uLnJWKfr0gS0QbaVOqg=",
     image:
-      "https://media.istockphoto.com/id/1459585618/vector/womens-history-month-card-poster-template-background-vector-eps-10.jpg?s=170667a&w=0&k=20&c=EsqJh5xATV5WhRZrViPM1A81uLnJWKfr0gS0QbaVOqg=",
+      "https://wallpapers.com/images/hd/single-woman-silhouette-on-a-sunset-yqavukbo1salom91.jpg",
     title: "Leadership & Career",
     description:
       "Creating opportunities for girls worldwide through education and mentorship.",
   },
   {
     image:
-      "https://www.orissapost.com/wp-content/uploads/2019/01/Women-empowerment.jpg",
+      "https://images.hindustantimes.com/img/2024/08/06/1600x900/executive-gc436a4b67_1920_1651728276281_1722932869524.jpg",
+    // image:
+    //   "https://www.orissapost.com/wp-content/uploads/2019/01/Women-empowerment.jpg",
     title: "Global Voices",
     description:
       "Empowering women to lead, innovate, and inspire the next generation.",
@@ -175,7 +181,11 @@ const respectSlides = [
                 {/* Dark Overlay */}
                 <div
                   className="position-absolute top-0 start-0 w-100 h-100"
-                  style={{ backgroundColor: "rgba(0,0,0,0.5)" }}
+                  // style={{ backgroundColor: "rgba(0,0,0,0.5)" }}
+                  style={{
+                    background:
+                      "linear-gradient(to bottom right, rgba(123,40,181,0.7), rgba(40,0,90,0.7))",
+                  }}
                 ></div>
 
                 {/* Slide Content - Left Side */}
@@ -529,10 +539,9 @@ const respectSlides = [
                   minHeight: "500px",
                   border: "none",
                   transition: "all 0.6s ease",
-                  
                 }}
               >
-                <div style={{ position: "relative", zIndex: 2,top:"180px" }}>
+                <div style={{ position: "relative", zIndex: 2, top: "180px" }}>
                   <h3
                     className="fw-bold mb-3"
                     style={{ fontSize: "1.5rem", color: "#fff" }}

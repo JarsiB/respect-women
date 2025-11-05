@@ -285,3 +285,100 @@
 .nav-link-item.active::after {
   width: 100%;
 }
+/*  */
+.nav-link-item:hover {
+  color: #e91e63 !important;
+  transform: translateY(-2px);
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*  */
+.nav-item:hover .mega-menu {
+  display: block !important;
+  animation: fadeInUp 0.4s ease;
+}
+
+.text-purple {
+  color: #7b1fa2;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*  */
+/* ✨ Elegant top border line */
+.d-lg-flex {
+  border-top: 2px solid rgba(255, 255, 255, 0.25);
+  border-bottom: 3px solid #b44cff;
+  position: relative;
+  padding: 0.5rem 0;
+}
+
+/* 🟣 Base nav link style */
+.nav-link-item {
+  position: relative;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+
+/* Hover and Active text color */
+.nav-link-item:hover,
+.nav-link-item.active {
+  color: #d79bf5; /* soft purple */
+}
+
+/* 🌈 Underline effect */
+.nav-link-item::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: linear-gradient(90deg, #b44cff, #ff4cf3);
+  transition: width 0.3s ease;
+}
+
+/* Hover/Active underline animation */
+.nav-link-item:hover::after,
+.nav-link-item.active::after {
+  width: 100%;
+}
+
+/* 🩵 Scroll state (white bg) color switch */
+.navbar.scrolled .nav-link-item {
+  color: #6a1b9a;
+}
+.navbar.scrolled .nav-link-item::after {
+  background: linear-gradient(90deg, #6a1b9a, #ab47bc);
+}
