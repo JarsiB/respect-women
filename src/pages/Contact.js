@@ -76,7 +76,7 @@ const Contact = () => {
         ></div>
 
         {/* Content */}
-        <div className="position-relative container" data-aos="zoom-in">
+        <div className="position-relative container mt-5" data-aos="zoom-in">
           <span
             className="fw-semibold d-block mb-3"
             style={{

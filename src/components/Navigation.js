@@ -232,28 +232,54 @@ const Navigation = () => {
         {
           title: "Our Vision",
           links: [
-            { label: "About the Movement", path: "/About" },
-            { label: "Objectives", path: "/objectives" },
-            { label: "Our Impact", path: "/impact" },
+            { label: "About the Movement", path: "/" },
+            { label: "Objectives", path: "/" },
+            { label: "Our Impact", path: "/" },
           ],
         },
         {
           title: "Get Involved",
           links: [
-            { label: "Join the Campaign", path: "/join" },
-            { label: "Volunteer with Us", path: "/volunteer" },
-            { label: "Partner Organizations", path: "/partners" },
+            { label: "Join the Campaign", path: "/" },
+            { label: "Volunteer with Us", path: "/" },
+            { label: "Partner Organizations", path: "/" },
           ],
         },
         {
           title: "Resources",
           links: [
-            { label: "Awareness Materials", path: "/resources" },
-            { label: "Workshops & Events", path: "/events" },
-            { label: "Contact Support", path: "/contact" },
+            { label: "Awareness Materials", path: "/" },
+            { label: "Workshops & Events", path: "/" },
+            { label: "Contact Support", path: "/" },
           ],
         },
       ],
+      // mega: [
+      //   {
+      //     title: "Our Vision",
+      //     links: [
+      //       { label: "About the Movement", path: "/About" },
+      //       { label: "Objectives", path: "/objectives" },
+      //       { label: "Our Impact", path: "/impact" },
+      //     ],
+      //   },
+      //   {
+      //     title: "Get Involved",
+      //     links: [
+      //       { label: "Join the Campaign", path: "/join" },
+      //       { label: "Volunteer with Us", path: "/volunteer" },
+      //       { label: "Partner Organizations", path: "/partners" },
+      //     ],
+      //   },
+      //   {
+      //     title: "Resources",
+      //     links: [
+      //       { label: "Awareness Materials", path: "/resources" },
+      //       { label: "Workshops & Events", path: "/events" },
+      //       { label: "Contact Support", path: "/contact" },
+      //     ],
+      //   },
+      // ],
     },
     {
       label: "Initiative By",
@@ -673,7 +699,7 @@ const Navigation = () => {
               height: "180px",
               width: "150px",
               position: "relative",
-              top: "-25px",
+              top: "-30px",
               objectFit: "contain",
               transition: "transform 0.3s ease",
             }}
@@ -704,15 +730,16 @@ const Navigation = () => {
             >
               Initiative By
             </span>
-            <img
-              src="https://housing-images.n7net.in/0b8ad14c/c267f2ade9b8ee75ddff2ad5a732e3ad/v0/medium.jpg"
-              alt="Initiative By Logo"
+            <span
+              className="fw-semibold"
               style={{
-                height: "45px",
-                width: "auto",
-                borderRadius: "6px",
+                fontSize: "1.5rem",
+                color: isScrolled ? "#ff5252" : "#fff", // redbrick highlight color
               }}
-            />
+              data-aos="zoom-in"
+            >
+              REDBRICK
+            </span>
           </div>
         </Link>
 
