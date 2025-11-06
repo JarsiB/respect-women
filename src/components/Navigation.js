@@ -677,11 +677,12 @@ const Navigation = () => {
         boxShadow: isScrolled
           ? "0 4px 25px rgba(0, 0, 0, 0.15)"
           : "0 4px 20px rgba(0, 0, 0, 0.1)",
-        margin: "10px",
-        padding: "0.25rem 1.5rem",
+        // margin: "10px",
+        padding: "0.2rem 1rem", // ↓ Reduced padding
         borderRadius: "20px",
         transition: "all 0.4s ease-in-out", // smooth color transition
         overflow: "visible",
+        
       }}
     >
       <div className="container d-flex align-items-center justify-content-between">
@@ -733,7 +734,7 @@ const Navigation = () => {
             <span
               className="fw-semibold"
               style={{
-                fontSize: "1.5rem",
+                fontSize: "1rem",
                 color: isScrolled ? "#ff5252" : "#fff", // redbrick highlight color
               }}
               data-aos="zoom-in"
