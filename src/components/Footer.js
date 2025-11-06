@@ -9,6 +9,7 @@ import {
   MapPin,
 } from "lucide-react";
 import logo from "../assets/r2.png";
+import "../App.css";
 
 const Footer = () => {
   return (
@@ -18,7 +19,7 @@ const Footer = () => {
         background: "linear-gradient(135deg, #5A0FC8, #7B28B5, #8C3BD8)",
         position: "relative",
         overflow: "hidden",
-        height: "60vh",
+        minHeight: "60vh",
       }}
     >
       <style>{`

@@ -700,7 +700,7 @@ const Navigation = () => {
               height: "180px",
               width: "150px",
               position: "relative",
-              top: "-30px",
+              top: "-40px",
               objectFit: "contain",
               transition: "transform 0.3s ease",
             }}
@@ -710,7 +710,7 @@ const Navigation = () => {
             style={{
               fontSize: "1rem",
               color: isScrolled ? "#7b1fa2" : "#fff",
-              marginTop: "-80px",
+              marginTop: "-90px",
             }}
             data-aos="zoom-in"
           >

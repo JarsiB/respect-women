@@ -66,7 +66,7 @@ const Initiative = () => {
         ></div>
 
         {/* Content */}
-        <div className="position-relative container" data-aos="zoom-in">
+        <div className="position-relative container " data-aos="zoom-in" style={{marginTop:"120px"}}>
           <span
             className="fw-semibold d-block mb-3"
             style={{

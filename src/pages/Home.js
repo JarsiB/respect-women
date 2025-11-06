@@ -205,16 +205,24 @@ const respectSlides = [
                         objectFit: "cover",
                       }}
                     />
-                    <h3
+                    {/* <h3
                       className="slide-title display-4 fw-bold mb-0"
+                      data-aos="zoom-in"
+                    >
+                      {slide.title}
+                    </h3> */}
+                    <h3
+                      className="slide-title display-4 fw-bold mb-0 hero-title"
                       data-aos="zoom-in"
                     >
                       {slide.title}
                     </h3>
                   </div>
 
-                  {/* Description */}
-                  <p className="slide-desc fs-4" data-aos="zoom-in">
+                  {/* <p className="slide-desc fs-4" data-aos="zoom-in">
+                    {slide.description}
+                  </p> */}
+                  <p className="slide-desc fs-4 hero-desc" data-aos="zoom-in">
                     {slide.description}
                   </p>
                 </div>
