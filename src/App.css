@@ -462,6 +462,23 @@
     margin-bottom: 2rem !important;
   }
 }
+/* 📱 Fix: Center Contact Info on small screens */
+@media (max-width: 767px) {
+  footer .col-lg-3 ul.list-unstyled li {
+    justify-content: center !important;
+    text-align: center !important;
+  }
+
+  footer .col-lg-3 ul.list-unstyled li svg {
+    margin-right: 0 !important;
+    margin-bottom: 5px !important;
+  }
+
+  footer .col-lg-3 ul.list-unstyled li span {
+    display: block !important;
+  }
+}
+
 /* Base styles */
 .hero-title {
   font-size: 3rem; /* large screens */
